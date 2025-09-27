@@ -1,0 +1,29 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform/
+.terraform.lock.hcl
+
+# Sensitive variable files
+part-1/variables.tf
+part-2/variables.tf
+part-3/variables.tf
+
+# Ignore tfvars (local configs)
+*.tfvars
+*.tfvars.json
+
+# Backup files
+*.backup
+*.bak
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
